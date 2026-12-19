@@ -1,0 +1,236 @@
+{
+  "tool": "keepwhich",
+  "version": "0.1.0",
+  "generated_at": "2025-12-16T00:00:00Z",
+  "read_only": true,
+  "roots": [
+    "files"
+  ],
+  "files_scanned": 17,
+  "skipped": {
+    "symlinks": 0,
+    "hidden": 0,
+    "empty": 0
+  },
+  "errors": [],
+  "exact_copies": [
+    {
+      "sha256": "3b450d9d05c2e985f5d4e56da3842aa6aeae836ecbfa70b8f7975bec0b1e932c",
+      "size": 18000,
+      "reclaimable_bytes": 36000,
+      "keep": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_004.bin",
+      "reasons": [
+        "its name has no copy marker such as '(1)' or 'copy'/'copia'",
+        "it is not in a backup, download or temporary folder",
+        "it has the oldest modification time, so it is most likely the original"
+      ],
+      "files": [
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_004.bin",
+          "modified": "2025-10-06 00:00 UTC",
+          "keep": true
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_03_download/TEST_FITTIZIO_blocco_004 (1).bin",
+          "modified": "2025-11-11 00:00 UTC",
+          "keep": false
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_03_download/TEST_FITTIZIO_blocco_004.bin",
+          "modified": "2025-11-10 00:00 UTC",
+          "keep": false
+        }
+      ]
+    },
+    {
+      "sha256": "c01b83ab9e54726ca7b36edc94f64c391eebd5c4cf8bd35f0e0e39b75a8cbfc6",
+      "size": 9000,
+      "reclaimable_bytes": 9000,
+      "keep": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_005.bin",
+      "reasons": [
+        "its name has no copy marker such as '(1)' or 'copy'/'copia'",
+        "it has the oldest modification time, so it is most likely the original"
+      ],
+      "files": [
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_005.bin",
+          "modified": "2025-11-03 00:00 UTC",
+          "keep": true
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_005 - Copia.bin",
+          "modified": "2025-11-04 00:00 UTC",
+          "keep": false
+        }
+      ]
+    },
+    {
+      "sha256": "2e54dd8546e4c534284e9fc0f14eba8ab7e11a66df482bacd707908eff45f0bf",
+      "size": 126,
+      "reclaimable_bytes": 126,
+      "keep": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v2.txt",
+      "reasons": [
+        "it is not in a backup, download or temporary folder",
+        "it has the oldest modification time, so it is most likely the original"
+      ],
+      "files": [
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v2.txt",
+          "modified": "2025-10-11 00:00 UTC",
+          "keep": true
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_02_backup/TEST_FITTIZIO_documento_001 v2.txt",
+          "modified": "2025-10-12 00:00 UTC",
+          "keep": false
+        }
+      ]
+    }
+  ],
+  "probable_revisions": [
+    {
+      "name_key": "test fittizio documento 001",
+      "extension": "txt",
+      "suggested_current": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v3 final.txt",
+      "confidence": "high",
+      "decided_by": "version in the name",
+      "content_similarity": 0.75,
+      "reasons": [
+        "decided by version in the name: 'TEST_FITTIZIO_documento_001 v3 final.txt' (v3, 'final'; modified 2025-10-21 00:00 UTC) vs 'TEST_FITTIZIO_documento_001 v2.txt' (v2; modified 2025-10-11 00:00 UTC)",
+        "the modification times agree with the name",
+        "contents share 75% of their lines with the runner-up"
+      ],
+      "files": [
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v3 final.txt",
+          "modified": "2025-10-21 00:00 UTC",
+          "size": 173,
+          "signals": [
+            "v3",
+            "'final'"
+          ],
+          "suggested": true
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v2.txt",
+          "modified": "2025-10-11 00:00 UTC",
+          "size": 126,
+          "signals": [
+            "v2"
+          ],
+          "suggested": false
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001.txt",
+          "modified": "2025-10-01 00:00 UTC",
+          "size": 90,
+          "signals": [],
+          "suggested": false
+        }
+      ]
+    },
+    {
+      "name_key": "test fittizio nota",
+      "extension": "md",
+      "suggested_current": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_nota_2025-11-15.md",
+      "confidence": "high",
+      "decided_by": "date in the name",
+      "content_similarity": 0.667,
+      "reasons": [
+        "decided by date in the name: 'TEST_FITTIZIO_nota_2025-11-15.md' (date 2025-11-15; modified 2025-11-15 00:00 UTC) vs 'TEST_FITTIZIO_nota_2025-10-03.md' (date 2025-10-03; modified 2025-10-03 00:00 UTC)",
+        "the modification times agree with the name",
+        "contents share 67% of their lines with the runner-up"
+      ],
+      "files": [
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_nota_2025-11-15.md",
+          "modified": "2025-11-15 00:00 UTC",
+          "size": 36,
+          "signals": [
+            "date 2025-11-15"
+          ],
+          "suggested": true
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_nota_2025-10-03.md",
+          "modified": "2025-10-03 00:00 UTC",
+          "size": 18,
+          "signals": [
+            "date 2025-10-03"
+          ],
+          "suggested": false
+        }
+      ]
+    },
+    {
+      "name_key": "test fittizio documento 002",
+      "extension": "txt",
+      "suggested_current": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v2.txt",
+      "confidence": "medium",
+      "decided_by": "version in the name",
+      "content_similarity": 0.75,
+      "reasons": [
+        "decided by version in the name: 'TEST_FITTIZIO_documento_002 v2.txt' (v2; modified 2025-10-26 00:00 UTC) vs 'TEST_FITTIZIO_documento_002 v1.txt' (v1; modified 2025-10-31 00:00 UTC)",
+        "note: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v1.txt was modified more recently (2025-10-31 00:00 UTC); the name says otherwise, check which one is really current",
+        "contents share 75% of their lines with the runner-up"
+      ],
+      "files": [
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v2.txt",
+          "modified": "2025-10-26 00:00 UTC",
+          "size": 83,
+          "signals": [
+            "v2"
+          ],
+          "suggested": true
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v1.txt",
+          "modified": "2025-10-31 00:00 UTC",
+          "size": 72,
+          "signals": [
+            "v1"
+          ],
+          "suggested": false
+        }
+      ]
+    },
+    {
+      "name_key": "test fittizio documento 003",
+      "extension": "txt",
+      "suggested_current": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_003 final.txt",
+      "confidence": "low",
+      "decided_by": "'final' marker in the name",
+      "content_similarity": 0.0,
+      "reasons": [
+        "decided by 'final' marker in the name: 'TEST_FITTIZIO_documento_003 final.txt' ('final'; modified 2025-10-15 00:00 UTC) vs 'TEST_FITTIZIO_documento_003.txt' (no marker; modified 2025-10-13 00:00 UTC)",
+        "the modification times agree with the name",
+        "contents share only 0% of their lines: they may be different documents with similar names, not revisions"
+      ],
+      "files": [
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_003 final.txt",
+          "modified": "2025-10-15 00:00 UTC",
+          "size": 54,
+          "signals": [
+            "'final'"
+          ],
+          "suggested": true
+        },
+        {
+          "path": "files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_003.txt",
+          "modified": "2025-10-13 00:00 UTC",
+          "size": 54,
+          "signals": [],
+          "suggested": false
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "exact_groups": 3,
+    "redundant_copies": 4,
+    "reclaimable_bytes": 45126,
+    "revision_groups": 4
+  }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KeepWhich report</title>
+<style>
+:root{--ink:#1d2327;--muted:#5b6670;--line:#d9dee3;--bg:#fafbfc;--keep:#1e6b3a;--keep-bg:#e5f4ea;
+--hi:#1e6b3a;--hi-bg:#e5f4ea;--med:#7a5a00;--med-bg:#fdf3d7;--low:#9b1c1c;--low-bg:#fbe3e3}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1100px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:36px 0 8px}
+.sub{color:var(--muted);margin:0 0 20px}
+.notice{background:#fff;border:1px solid var(--line);border-left:6px solid #2563a8;border-radius:8px;padding:12px 16px;margin:0 0 20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:0 0 8px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+.stat b{display:block;font-size:22px}.stat span{color:var(--muted);font-size:13px}
+.group{background:#fff;border:1px solid var(--line);border-radius:8px;margin:0 0 14px;padding:14px 16px}
+.group h3{margin:0 0 8px;font-size:15px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:6px 10px;border-bottom:1px solid var(--line);font-size:14px}
+th{font-weight:600;color:var(--muted);font-size:13px}
+tr.keep td{background:var(--keep-bg)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.b-keep{color:var(--keep);background:var(--keep-bg)}.b-high{color:var(--hi);background:var(--hi-bg)}
+.b-medium{color:var(--med);background:var(--med-bg)}.b-low{color:var(--low);background:var(--low-bg)}
+.why{margin:8px 0 0;padding-left:18px;font-size:14px}.why li{margin:2px 0}
+.muted{color:var(--muted)}
+.scroll{overflow-x:auto}
+.empty{color:var(--muted);font-style:italic}
+footer{margin-top:40px;color:var(--muted);font-size:13px}
+@media print{body{background:#fff}.group{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>Which file to keep</h1>
+<p class="sub">KeepWhich report - files</p>
+<div class="notice"><strong>Read-only.</strong> KeepWhich did not move, rename or delete anything. These are suggestions: check them before acting, and keep a backup.</div>
+<div class="stats">
+<div class="stat"><b>17</b><span>files scanned</span></div>
+<div class="stat"><b>3</b><span>groups of exact copies (4 redundant)</span></div>
+<div class="stat"><b>44.1 KB</b><span>held by redundant exact copies</span></div>
+<div class="stat"><b>4</b><span>groups of probable revisions</span></div>
+</div>
+<p class="muted" style="font-size:13px">Skipped: 0 symbolic link(s), 0 hidden item(s), 0 empty file(s). Generated 2025-12-16T00:00:00Z.</p>
+<h2>Exact copies</h2>
+<p class="muted">Byte-identical files (same SHA-256). Removing the extra copies loses no content.</p>
+<section class="group"><h3>3 identical files, 17.6 KB each <span class="muted">- 35.2 KB in redundant copies</span></h3><div class="scroll"><table><thead><tr><th>Suggestion</th><th>Path</th><th>Modified</th></tr></thead><tbody><tr class="keep"><td><span class="badge b-keep">Keep</span></td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_004.bin</code></td><td>2025-10-06 00:00 UTC</td></tr><tr class=""><td>identical copy</td><td><code>files/TEST_FITTIZIO_cartella_03_download/TEST_FITTIZIO_blocco_004 (1).bin</code></td><td>2025-11-11 00:00 UTC</td></tr><tr class=""><td>identical copy</td><td><code>files/TEST_FITTIZIO_cartella_03_download/TEST_FITTIZIO_blocco_004.bin</code></td><td>2025-11-10 00:00 UTC</td></tr></tbody></table></div><p class="muted" style="margin:8px 0 0;font-size:13px">Why keep the highlighted one:</p><ul class="why"><li>its name has no copy marker such as &#x27;(1)&#x27; or &#x27;copy&#x27;/&#x27;copia&#x27;</li><li>it is not in a backup, download or temporary folder</li><li>it has the oldest modification time, so it is most likely the original</li></ul><p class="muted" style="margin:6px 0 0;font-size:12px">SHA-256 3b450d9d05c2e985f5d4e56da3842aa6aeae836ecbfa70b8f7975bec0b1e932c</p></section><section class="group"><h3>2 identical files, 8.8 KB each <span class="muted">- 8.8 KB in redundant copies</span></h3><div class="scroll"><table><thead><tr><th>Suggestion</th><th>Path</th><th>Modified</th></tr></thead><tbody><tr class="keep"><td><span class="badge b-keep">Keep</span></td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_005.bin</code></td><td>2025-11-03 00:00 UTC</td></tr><tr class=""><td>identical copy</td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_005 - Copia.bin</code></td><td>2025-11-04 00:00 UTC</td></tr></tbody></table></div><p class="muted" style="margin:8px 0 0;font-size:13px">Why keep the highlighted one:</p><ul class="why"><li>its name has no copy marker such as &#x27;(1)&#x27; or &#x27;copy&#x27;/&#x27;copia&#x27;</li><li>it has the oldest modification time, so it is most likely the original</li></ul><p class="muted" style="margin:6px 0 0;font-size:12px">SHA-256 c01b83ab9e54726ca7b36edc94f64c391eebd5c4cf8bd35f0e0e39b75a8cbfc6</p></section><section class="group"><h3>2 identical files, 126 B each <span class="muted">- 126 B in redundant copies</span></h3><div class="scroll"><table><thead><tr><th>Suggestion</th><th>Path</th><th>Modified</th></tr></thead><tbody><tr class="keep"><td><span class="badge b-keep">Keep</span></td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v2.txt</code></td><td>2025-10-11 00:00 UTC</td></tr><tr class=""><td>identical copy</td><td><code>files/TEST_FITTIZIO_cartella_02_backup/TEST_FITTIZIO_documento_001 v2.txt</code></td><td>2025-10-12 00:00 UTC</td></tr></tbody></table></div><p class="muted" style="margin:8px 0 0;font-size:13px">Why keep the highlighted one:</p><ul class="why"><li>it is not in a backup, download or temporary folder</li><li>it has the oldest modification time, so it is most likely the original</li></ul><p class="muted" style="margin:6px 0 0;font-size:12px">SHA-256 2e54dd8546e4c534284e9fc0f14eba8ab7e11a66df482bacd707908eff45f0bf</p></section>
+<h2>Probable revisions</h2>
+<p class="muted">Different files whose names say they are versions of the same document. Older revisions may still matter: this is a guess from names and dates, not from content.</p>
+<section class="group"><h3><span class="muted" style="font-weight:400">Names reading</span> <code>&quot;test fittizio documento 001&quot; (*.txt)</code> - 3 versions <span class="badge b-high">High confidence</span></h3><div class="scroll"><table><thead><tr><th>Suggestion</th><th>Path</th><th>Signals in the name</th><th>Modified</th></tr></thead><tbody><tr class="keep"><td><span class="badge b-keep">Likely current</span></td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v3 final.txt</code></td><td>v3, &#x27;final&#x27;</td><td>2025-10-21 00:00 UTC</td></tr><tr class=""><td>older revision?</td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v2.txt</code></td><td>v2</td><td>2025-10-11 00:00 UTC</td></tr><tr class=""><td>older revision?</td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001.txt</code></td><td>-</td><td>2025-10-01 00:00 UTC</td></tr></tbody></table></div><p class="muted" style="margin:8px 0 0;font-size:13px">Why:</p><ul class="why"><li>decided by version in the name: &#x27;TEST_FITTIZIO_documento_001 v3 final.txt&#x27; (v3, &#x27;final&#x27;; modified 2025-10-21 00:00 UTC) vs &#x27;TEST_FITTIZIO_documento_001 v2.txt&#x27; (v2; modified 2025-10-11 00:00 UTC)</li><li>the modification times agree with the name</li><li>contents share 75% of their lines with the runner-up</li></ul></section><section class="group"><h3><span class="muted" style="font-weight:400">Names reading</span> <code>&quot;test fittizio nota&quot; (*.md)</code> - 2 versions <span class="badge b-high">High confidence</span></h3><div class="scroll"><table><thead><tr><th>Suggestion</th><th>Path</th><th>Signals in the name</th><th>Modified</th></tr></thead><tbody><tr class="keep"><td><span class="badge b-keep">Likely current</span></td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_nota_2025-11-15.md</code></td><td>date 2025-11-15</td><td>2025-11-15 00:00 UTC</td></tr><tr class=""><td>older revision?</td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_nota_2025-10-03.md</code></td><td>date 2025-10-03</td><td>2025-10-03 00:00 UTC</td></tr></tbody></table></div><p class="muted" style="margin:8px 0 0;font-size:13px">Why:</p><ul class="why"><li>decided by date in the name: &#x27;TEST_FITTIZIO_nota_2025-11-15.md&#x27; (date 2025-11-15; modified 2025-11-15 00:00 UTC) vs &#x27;TEST_FITTIZIO_nota_2025-10-03.md&#x27; (date 2025-10-03; modified 2025-10-03 00:00 UTC)</li><li>the modification times agree with the name</li><li>contents share 67% of their lines with the runner-up</li></ul></section><section class="group"><h3><span class="muted" style="font-weight:400">Names reading</span> <code>&quot;test fittizio documento 002&quot; (*.txt)</code> - 2 versions <span class="badge b-medium">Medium confidence</span></h3><div class="scroll"><table><thead><tr><th>Suggestion</th><th>Path</th><th>Signals in the name</th><th>Modified</th></tr></thead><tbody><tr class="keep"><td><span class="badge b-keep">Likely current</span></td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v2.txt</code></td><td>v2</td><td>2025-10-26 00:00 UTC</td></tr><tr class=""><td>older revision?</td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v1.txt</code></td><td>v1</td><td>2025-10-31 00:00 UTC</td></tr></tbody></table></div><p class="muted" style="margin:8px 0 0;font-size:13px">Why:</p><ul class="why"><li>decided by version in the name: &#x27;TEST_FITTIZIO_documento_002 v2.txt&#x27; (v2; modified 2025-10-26 00:00 UTC) vs &#x27;TEST_FITTIZIO_documento_002 v1.txt&#x27; (v1; modified 2025-10-31 00:00 UTC)</li><li>note: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v1.txt was modified more recently (2025-10-31 00:00 UTC); the name says otherwise, check which one is really current</li><li>contents share 75% of their lines with the runner-up</li></ul></section><section class="group"><h3><span class="muted" style="font-weight:400">Names reading</span> <code>&quot;test fittizio documento 003&quot; (*.txt)</code> - 2 versions <span class="badge b-low">Low confidence</span></h3><div class="scroll"><table><thead><tr><th>Suggestion</th><th>Path</th><th>Signals in the name</th><th>Modified</th></tr></thead><tbody><tr class="keep"><td><span class="badge b-keep">Likely current</span></td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_003 final.txt</code></td><td>&#x27;final&#x27;</td><td>2025-10-15 00:00 UTC</td></tr><tr class=""><td>older revision?</td><td><code>files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_003.txt</code></td><td>-</td><td>2025-10-13 00:00 UTC</td></tr></tbody></table></div><p class="muted" style="margin:8px 0 0;font-size:13px">Why:</p><ul class="why"><li>decided by &#x27;final&#x27; marker in the name: &#x27;TEST_FITTIZIO_documento_003 final.txt&#x27; (&#x27;final&#x27;; modified 2025-10-15 00:00 UTC) vs &#x27;TEST_FITTIZIO_documento_003.txt&#x27; (no marker; modified 2025-10-13 00:00 UTC)</li><li>the modification times agree with the name</li><li>contents share only 0% of their lines: they may be different documents with similar names, not revisions</li></ul></section>
+
+<footer>Generated by KeepWhich 0.1.0 - offline, read-only.</footer>
+</main>
+</body>
+</html>

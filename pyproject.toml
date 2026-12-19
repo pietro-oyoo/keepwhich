@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keepwhich"
+version = "0.1.0"
+description = "Read-only finder of exact file copies and probable revisions that explains which file to keep."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Studio OYOO" }]
+requires-python = ">=3.11"
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: System :: Filesystems",
+]
+
+[project.scripts]
+keepwhich = "keepwhich.cli:main"
+
+[tool.setuptools]
+packages = ["keepwhich"]

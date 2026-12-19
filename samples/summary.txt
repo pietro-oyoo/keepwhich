@@ -1,0 +1,37 @@
+KeepWhich 0.1.0 - read-only scan of files
+Files scanned: 17. Exact-copy groups: 3 (4 redundant copies, 44.1 KB). Probable-revision groups: 4.
+Nothing was moved, renamed or deleted.
+
+EXACT  keep files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_004.bin
+         same bytes: files/TEST_FITTIZIO_cartella_03_download/TEST_FITTIZIO_blocco_004 (1).bin
+         same bytes: files/TEST_FITTIZIO_cartella_03_download/TEST_FITTIZIO_blocco_004.bin
+         why: its name has no copy marker such as '(1)' or 'copy'/'copia'; it is not in a backup, download or temporary folder; it has the oldest modification time, so it is most likely the original
+EXACT  keep files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_005.bin
+         same bytes: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_blocco_005 - Copia.bin
+         why: its name has no copy marker such as '(1)' or 'copy'/'copia'; it has the oldest modification time, so it is most likely the original
+EXACT  keep files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v2.txt
+         same bytes: files/TEST_FITTIZIO_cartella_02_backup/TEST_FITTIZIO_documento_001 v2.txt
+         why: it is not in a backup, download or temporary folder; it has the oldest modification time, so it is most likely the original
+REVS   likely current files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v3 final.txt  [high confidence]
+         older?: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001 v2.txt
+         older?: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_001.txt
+         why: decided by version in the name: 'TEST_FITTIZIO_documento_001 v3 final.txt' (v3, 'final'; modified 2025-10-21 00:00 UTC) vs 'TEST_FITTIZIO_documento_001 v2.txt' (v2; modified 2025-10-11 00:00 UTC)
+         why: the modification times agree with the name
+         why: contents share 75% of their lines with the runner-up
+REVS   likely current files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_nota_2025-11-15.md  [high confidence]
+         older?: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_nota_2025-10-03.md
+         why: decided by date in the name: 'TEST_FITTIZIO_nota_2025-11-15.md' (date 2025-11-15; modified 2025-11-15 00:00 UTC) vs 'TEST_FITTIZIO_nota_2025-10-03.md' (date 2025-10-03; modified 2025-10-03 00:00 UTC)
+         why: the modification times agree with the name
+         why: contents share 67% of their lines with the runner-up
+REVS   likely current files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v2.txt  [medium confidence]
+         older?: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v1.txt
+         why: decided by version in the name: 'TEST_FITTIZIO_documento_002 v2.txt' (v2; modified 2025-10-26 00:00 UTC) vs 'TEST_FITTIZIO_documento_002 v1.txt' (v1; modified 2025-10-31 00:00 UTC)
+         why: note: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_002 v1.txt was modified more recently (2025-10-31 00:00 UTC); the name says otherwise, check which one is really current
+         why: contents share 75% of their lines with the runner-up
+REVS   likely current files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_003 final.txt  [low confidence]
+         older?: files/TEST_FITTIZIO_cartella_01/TEST_FITTIZIO_documento_003.txt
+         why: decided by 'final' marker in the name: 'TEST_FITTIZIO_documento_003 final.txt' ('final'; modified 2025-10-15 00:00 UTC) vs 'TEST_FITTIZIO_documento_003.txt' (no marker; modified 2025-10-13 00:00 UTC)
+         why: the modification times agree with the name
+         why: contents share only 0% of their lines: they may be different documents with similar names, not revisions
+HTML report: report.html
+JSON report: report.json
